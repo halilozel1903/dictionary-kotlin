@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/halilozel1903/dictionary-kotlin/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/dictionary-kotlin/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://jitpack.io/#halilozel1903/dictionary-kotlin"><img src="https://jitpack.io/v/halilozel1903/dictionary-kotlin.svg" alt="JitPack"></a>
-  <img src="https://img.shields.io/badge/Kotlin-2.4-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.4">
+  <img src="https://img.shields.io/badge/Kotlin-2.5-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.5">
   <img src="https://img.shields.io/badge/Free%20Dictionary%20API-v2-3B2F72" alt="Free Dictionary API v2">
   <img src="https://img.shields.io/badge/Ktor-3.6-087CFA?logo=ktor&logoColor=white" alt="Ktor 3.6">
   <img src="https://img.shields.io/badge/Wear%20OS-Compose%20Material%203-4285F4?logo=wearos&logoColor=white" alt="Compose for Wear OS, Material 3">
@@ -104,10 +104,10 @@ Then the dependency:
 
 ```kotlin
 dependencies {
-    implementation("com.github.halilozel1903.dictionary-kotlin:dictionary:1.0.0")
+    implementation("com.github.halilozel1903.dictionary-kotlin:dictionary:1.1.0")
 
     // Optional: use OkHttp instead of Ktor's CIO engine.
-    implementation("io.ktor:ktor-client-okhttp:3.6.0")
+    implementation("io.ktor:ktor-client-okhttp:3.6.3")
 }
 ```
 
@@ -218,6 +218,15 @@ Lists use `TransformingLazyColumn` in a `ScreenScaffold`, so items morph at the 
 ## Credits
 
 Definitions by the [Free Dictionary API](https://dictionaryapi.dev) ([source](https://github.com/meetDeveloper/freeDictionaryAPI)), built from [Wiktionary](https://en.wiktionary.org) content under CC BY-SA, or by Wiktionary's [REST API](https://en.wiktionary.org/api/rest_v1/) directly (text under CC BY-SA 4.0). Each entry carries its license and source urls; show them when you display definitions. This library is not affiliated with the Free Dictionary API or Wiktionary.
+
+## Requirements
+
+- Any JVM or Android project on Java 17
+- To build this repository: JDK 17 or newer and Android SDK 37.2; the Gradle wrapper downloads the rest
+
+## Contributing
+
+Issues and pull requests are welcome. Please run `./gradlew test` before opening a PR.
 
 ## License
 
