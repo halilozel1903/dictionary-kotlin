@@ -42,7 +42,7 @@ jobs:
         # it refuses (its Cloudflare protection challenges GitHub's runners), Wiktionary's REST API is used instead.
         # If neither answers, the job fails here with a clear reason. Both use the library's own User-Agent.
         run: |
-          ua="dictionary-kotlin/1.0.0 (+https://github.com/halilozel1903/dictionary-kotlin)"
+          ua="dictionary-kotlin/1.1.0 (+https://github.com/halilozel1903/dictionary-kotlin)"
           free="https://api.dictionaryapi.dev/api/v2/entries/en/serendipity"
           wiki="https://en.wiktionary.org/api/rest_v1/page/definition/serendipity"
           code=000
