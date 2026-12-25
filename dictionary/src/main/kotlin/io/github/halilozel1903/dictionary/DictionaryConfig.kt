@@ -55,7 +55,7 @@ public class DictionaryConfig internal constructor() {
     public var clock: Clock = Clock.systemUTC()
 
     /** Sent with every request. */
-    public var userAgent: String = "dictionary-kotlin/1.0.0 (+https://github.com/halilozel1903/dictionary-kotlin)"
+    public var userAgent: String = "dictionary-kotlin/1.1.0 (+https://github.com/halilozel1903/dictionary-kotlin)"
 
     /** Timeout of one request, in milliseconds. */
     public var requestTimeoutMillis: Long = 20_000
